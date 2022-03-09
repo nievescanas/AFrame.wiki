@@ -1,14 +1,14 @@
-Welcome to the AFrame wiki!
-![](https://github.com/nievescanas/2020-2021-LTAW-Practicas/blob/main/P0/image3740.png?raw=true)
+#  **Welcome to the AFrame wiki!**
+![](https://github.com/nievescanas/AFrame/blob/main/Wiki/Img/a-frame.png?raw=true)
 
 ## **Información**
 
-* **Grado:** prueba
-* **Descripción:** Estudio del campo de los servicios multimedia a través de Internet
+* **Grado:** Ingeniería en sistemas audiovisuales y multimedia
+* **Descripción:** Estudio del campo de los servicios multimedia-3D a través de Internet
    * Tecnologías de servidor: 
-       * Node .js, 
-       * django, 
-       * electron...
+       *  
+       *  
+       * ...
 
 ## **Información técnica del equipo**
 * SO: 
@@ -22,7 +22,6 @@ Welcome to the AFrame wiki!
 ## **Práctica 1**
 
 ## **Enlaces**
-
 
 ## **Autor**
 * [Nieves Canas Martín](https://github.com/nievescanas) :)
