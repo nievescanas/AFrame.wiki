@@ -17,7 +17,7 @@
 
 ## **Contenidos**
 
-* [Práctica 0](https://github.com/nievescanas/2020-2021-LTAW-Practicas/wiki#pr%C3%A1ctica-0): Herramientas: Github, VSCode, wiki y Markdown
+* [Wiki](https://github.com/nievescanas/2020-2021-LTAW-Practicas/wiki#pr%C3%A1ctica-0): Contenido
 
 ## **Práctica 1**
 
