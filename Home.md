@@ -17,9 +17,6 @@
 * [Wiki](https://github.com/nievescanas/AFrame/tree/main/Wiki): Contenido
 * [Test 1](https://github.com/nievescanas/AFrame/tree/main/Test%201): Código + Info
 
-
-## **Práctica 1**
-
 ## **Enlaces**
 
 ## **Autor**
