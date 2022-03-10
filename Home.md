@@ -5,10 +5,7 @@
 
 * **Grado:** Ingeniería en sistemas audiovisuales y multimedia
 * **Descripción:** Estudio del campo de los servicios multimedia-3D a través de Internet
-   * Tecnologías de servidor: 
-       *  
-       *  
-       * ...
+   * Prueba: 
 
 ## **Información técnica del equipo**
 * SO: 
