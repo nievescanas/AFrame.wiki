@@ -14,7 +14,8 @@
 
 ## **Contenidos**
 
-* [Wiki](https://github.com/nievescanas/AFrame/tree/main/Wiki): Contenido
+* [Code](https://github.com/nievescanas/AFrame): Todo el contenido
+* [Wiki](https://github.com/nievescanas/AFrame/tree/main/Wiki): Contenido de la wiki
 * [Test 1](https://github.com/nievescanas/AFrame/tree/main/Test%201): Código + Info
 
 ## **Enlaces**
